@@ -100,7 +100,7 @@ class KeranjangController extends Controller
                     'subtotal'     => $item->produk->harga * $item->jumlah,
                 ]);
 
-                // Syarat UAS: stok produk di database berkurang saat checkout
+                // stok produk di database berkurang saat checkout
                 $item->produk->decrement('stok', $item->jumlah);
             }
 
